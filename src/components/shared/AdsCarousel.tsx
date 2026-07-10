@@ -53,11 +53,6 @@ export default function AdsCarousel() {
                   className="object-cover"
                   priority={ad.id === 1}
                 />
-                <div className="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent flex items-center p-6 md:p-12">
-                  <h2 className="text-white text-2xl md:text-4xl font-bold max-w-md drop-shadow-md">
-                    {ad.title}
-                  </h2>
-                </div>
               </div>
             </CarouselItem>
           ))}

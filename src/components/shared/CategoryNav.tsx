@@ -17,7 +17,7 @@ export default function CategoryNav() {
   return (
     <div className="py-6 overflow-x-auto no-scrollbar border-b">
       <div className="container mx-auto px-4">
-        <div className="flex items-center gap-6 min-w-max">
+        <div className="flex items-center gap-6 w-max mx-auto">
           <Link 
             href="/search"
             className="flex flex-col items-center gap-2 group"
