@@ -8,19 +8,23 @@ export default function Header() {
     <header className="sticky top-0 z-50 w-full border-b bg-primary text-primary-foreground shadow-sm">
       <div className="container mx-auto px-4 h-16 flex items-center justify-between gap-4">
         {/* Logo */}
-        <Link href="/" className="font-bold text-2xl tracking-tight text-white flex-shrink-0">
-          Barkasku
+        <Link href="/" className="text-white flex-shrink-0 flex items-baseline gap-1.5 hover:opacity-90 transition-opacity">
+          <span className="font-bold text-3xl tracking-tight">Barkasku</span>
+          <span className="text-sm font-medium opacity-90">by @barkasjogjaa_</span>
         </Link>
 
         {/* Search */}
-        <div className="flex-1 max-w-xl hidden md:flex items-center relative">
+        <form action="/search" className="flex-1 max-w-xl hidden md:flex items-center relative">
           <Input 
+            name="q"
             type="search" 
             placeholder="Cari barang bekas..." 
-            className="w-full bg-white text-black pl-4 pr-10 rounded-full border-none focus-visible:ring-secondary"
+            className="w-full bg-white text-black pl-4 pr-12 rounded-full border-none focus-visible:ring-secondary"
           />
-          <Search className="absolute right-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
-        </div>
+          <button type="submit" className="absolute right-2 top-1/2 -translate-y-1/2 p-2 text-gray-400 hover:text-secondary transition-colors">
+            <Search className="h-5 w-5" />
+          </button>
+        </form>
 
         {/* Actions */}
         <div className="flex items-center gap-2 md:gap-4">
